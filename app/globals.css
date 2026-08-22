@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root{--ink:#14231d;--brand:#176b4d;--brand2:#0e5139;--mint:#e9f5ef;--sand:#fbf7ef;--line:#e6ebe8;--muted:#718079}
+*{box-sizing:border-box} html{background:#eef2ef} body{margin:0;background:#f8faf8;color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit} button,input,select,textarea{font:inherit}
+.mobile-shell{width:100%;max-width:520px;min-height:100dvh;margin:0 auto;background:#fff;box-shadow:0 0 60px rgba(23,55,43,.08);position:relative;overflow-x:hidden;padding-bottom:86px}
+.page{padding:18px 18px 26px}.card{background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 8px 30px rgba(24,54,43,.06)}
+.soft-card{background:#f5f8f6;border:1px solid #ebefec;border-radius:22px}.section-title{font-size:20px;line-height:1.2;font-weight:800;letter-spacing:-.02em}.muted{color:var(--muted)}
+.brand-grad{background:linear-gradient(135deg,#173d30,#0d6a48 65%,#8ec6a7)}.hide-scrollbar::-webkit-scrollbar{display:none}.hide-scrollbar{scrollbar-width:none}
+.safe-top{padding-top:max(8px,env(safe-area-inset-top))}.bottom-safe{padding-bottom:max(12px,env(safe-area-inset-bottom))}
+.chip{border:1px solid #dfe7e2;border-radius:999px;padding:9px 13px;background:#fff;font-size:13px;font-weight:700;white-space:nowrap}.chip.active{background:#163d30;color:#fff;border-color:#163d30}
+.primary{background:#163d30;color:#fff;border:0;border-radius:16px;padding:13px 16px;font-weight:800}.secondary{background:#eef6f1;color:#164e38;border:0;border-radius:16px;padding:12px 15px;font-weight:800}
+.input{width:100%;background:#f7f9f8;border:1px solid #e2e8e4;border-radius:16px;padding:13px 14px;outline:none}.input:focus{border-color:#91b4a3;box-shadow:0 0 0 3px rgba(23,107,77,.08)}
+.fade-in{animation:fade .32s ease-out}.float-in{animation:float .45s ease-out}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes float{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+.maplibregl-map{position:absolute!important;inset:0;width:100%!important;height:100%!important;font-family:Arial,Helvetica,sans-serif;background:#dfece6;outline:none}
+.maplibregl-canvas-container,.maplibregl-canvas{width:100%!important;height:100%!important}
+.maplibregl-canvas{position:absolute;inset:0}
+.maplibregl-canvas:focus-visible{outline:3px solid #f1c66e;outline-offset:-3px}
+.maplibregl-ctrl-bottom-right{z-index:25}
+.maplibregl-ctrl-attrib{border-radius:9px 0 0 0!important;font-size:9px!important}
+.roamly-photo-marker{position:relative;width:48px;height:54px;padding:0;border:3px solid #fff;border-radius:17px 17px 17px 5px;background:#176b4d;box-shadow:0 8px 20px rgba(8,44,33,.38);cursor:pointer;transform:rotate(-4deg);transition:transform .18s ease,filter .18s ease}
+.roamly-photo-marker:after{content:"";position:absolute;left:3px;bottom:-7px;width:13px;height:13px;border-radius:2px;background:#fff;transform:rotate(45deg);z-index:-1}
+.roamly-photo-marker img{width:100%;height:100%;display:block;border-radius:13px 13px 13px 3px;object-fit:cover}
+.roamly-photo-marker:hover,.roamly-photo-marker:focus-visible{filter:saturate(1.18);transform:translateY(-3px) scale(1.08);z-index:2}
+.roamly-photo-marker:focus-visible{outline:3px solid #f1c66e;outline-offset:3px}
+.map-control{width:44px;height:44px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.8);border-radius:15px;background:rgba(255,255,255,.94);color:#163d30;box-shadow:0 6px 18px rgba(17,48,38,.18);backdrop-filter:blur(8px)}
+.map-control:active{transform:scale(.96)}

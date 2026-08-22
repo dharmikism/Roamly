@@ -1,0 +1,1 @@
+export default function Loading(){return <div className="page animate-pulse"><div className="h-7 w-40 bg-[#e9eeeb] rounded-lg"/><div className="h-12 bg-[#edf1ee] rounded-2xl mt-5"/><div className="h-72 bg-[#e7ece9] rounded-[28px] mt-5"/><div className="h-36 bg-[#edf1ee] rounded-[26px] mt-5"/></div>}

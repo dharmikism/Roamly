@@ -1,0 +1,40 @@
+{
+  "name": "roamly",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "predev": "node ./scripts/copy-maplibre-worker.mjs",
+    "dev": "next dev",
+    "prebuild": "node ./scripts/copy-maplibre-worker.mjs",
+    "build": "next build",
+    "start": "next start",
+    "android:add": "npx cap add android",
+    "android:sync": "npm run build && npx cap sync android",
+    "android:open": "npx cap open android",
+    "data:generate-india": "node ./scripts/generate-india-places.mjs",
+    "db:import-india": "node ./scripts/import-india-places.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/app": "^8.1.1",
+    "@capacitor/browser": "^8.0.4",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/screen-reader": "^8.0.0",
+    "@supabase/supabase-js": "^2.112.3",
+    "lucide-react": "latest",
+    "maplibre-gl": "^6.5.0",
+    "next": "^16.3.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zustand": "latest"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0",
+    "@tailwindcss/postcss": "^4.3.0",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "tailwindcss": "^4.3.0",
+    "typescript": "latest"
+  }
+}
