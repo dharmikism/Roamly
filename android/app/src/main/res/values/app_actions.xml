@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom App Actions currently match en-US Assistant queries. -->
+    <string-array name="plan_trip_queries">
+        <item>plan a trip to $destination</item>
+        <item>plan my trip to $destination</item>
+        <item>create a trip to $destination</item>
+        <item>start planning a trip to $destination</item>
+    </string-array>
+</resources>

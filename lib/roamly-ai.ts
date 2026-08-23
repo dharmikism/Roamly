@@ -82,7 +82,7 @@ async function askAgentRouterDirectly(messages: RoamlyAIMessage[], apiKey: strin
 }
 
 export async function askRoamlyAI(messages: RoamlyAIMessage[]) {
-  const directKey = process.env.NEXT_PUBLIC_AGENTROUTER_KEY;
+  const directKey = process.env.NEXT_PUBLIC_AGENTROUTER_KEY?.trim();
   if (directKey) return askAgentRouterDirectly(messages, directKey);
 
   const supabase = getSupabaseClient();

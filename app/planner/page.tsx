@@ -63,8 +63,18 @@ export default function Planner() {
   const [result, setResult] = useState<(typeof destinations)[number] | null>(null);
 
   useEffect(() => {
-    const queryDestination = new URLSearchParams(window.location.search).get('destination');
-    if (queryDestination) setDestinationName(queryDestination);
+    const setVoiceDestination = (value: string | null) => {
+      if (value) {
+        setDestinationName(value);
+        setStep(0);
+      }
+    };
+    setVoiceDestination(new URLSearchParams(window.location.search).get('destination'));
+    const onVoiceDestination = (event: Event) => {
+      setVoiceDestination((event as CustomEvent<string>).detail);
+    };
+    window.addEventListener('roamly:voice-destination', onVoiceDestination);
+    return () => window.removeEventListener('roamly:voice-destination', onVoiceDestination);
   }, []);
 
   const selectedIndiaPlace = useMemo(

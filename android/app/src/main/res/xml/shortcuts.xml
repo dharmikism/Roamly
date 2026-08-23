@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!--
+        Lets Google Assistant turn a phrase such as
+        "ask Roamly to plan a trip to Bengaluru" into a planner deep link.
+    -->
+    <capability
+        android:name="custom.actions.intent.PLAN_TRIP"
+        app:queryPatterns="@array/plan_trip_queries">
+        <intent android:action="android.intent.action.VIEW">
+            <url-template android:value="com.roamly.travel://planner{?destination}" />
+            <parameter
+                android:name="destination"
+                android:key="destination"
+                android:mimeType="https://schema.org/Text"
+                android:required="true" />
+        </intent>
+    </capability>
+
+</shortcuts>
