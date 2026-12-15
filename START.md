@@ -33,7 +33,7 @@ Example: `http://192.168.1.25:3000`. Allow Node.js through Windows Firewall if p
 
 ## 3. Install the existing APK
 
-1. Copy `Roamly-debug.apk` to the Android phone.
+1. Download `Roamly-debug.apk` from the [Releases page](../../releases) (or build it, see below) and copy it to the Android phone.
 2. Open it on the phone.
 3. If Android asks, allow that file manager or browser to **Install unknown apps**.
 4. Install Roamly, open it, and choose **Continue as guest**.
