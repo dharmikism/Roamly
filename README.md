@@ -162,6 +162,10 @@ The client also supports a disposable `NEXT_PUBLIC_AGENTROUTER_KEY` for direct d
 
 ## Android APK
 
+To just try the app, download `Roamly-debug.apk` from the [Releases page](../../releases).
+
+To build it yourself:
+
 Requirements: Android Studio with Android SDK 36 and a compatible JDK (the bundled Android Studio JDK is recommended).
 
 On Windows, run:
@@ -170,7 +174,7 @@ On Windows, run:
 BUILD_APK.bat
 ```
 
-The script installs dependencies when needed, exports the Next.js site, synchronizes Capacitor, builds a debug APK, and copies it to `Roamly-debug.apk` in the repository root.
+The script installs dependencies when needed, exports the Next.js site, synchronizes Capacitor, builds a debug APK, and copies it to `Roamly-debug.apk` in the repository root. That file is ignored by git; publish it through a GitHub release instead of committing it.
 
 Manual build:
 

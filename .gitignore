@@ -6,3 +6,8 @@ android/app/build
 .DS_Store
 .env.local
 .env*.local
+
+# Build output and editor files
+*.apk
+*.tsbuildinfo
+.idea/
