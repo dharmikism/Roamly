@@ -1,5 +1,7 @@
 # Roamly
 
+> 🏆 **2nd place** at the 24 Hours Build-A-Thon 2026, Sreenidhi University
+
 **Accessible, voice-enabled travel planning for web and Android.**
 
 Roamly is a mobile-first hackathon app that helps people discover destinations, compare accessibility support, create practical itineraries, and manage trips. Its core planner and trip database work locally; maps, cloud sync, Google sign-in, and AI can be enabled with online services.
